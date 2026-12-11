@@ -1,1 +1,0 @@
-# bayramgaygusuz.github.io
